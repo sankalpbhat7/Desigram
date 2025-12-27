@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+:root {
+  /* Lavender Theme for Light Mode - Darker Shade Request */
+  --background: #ffffff;
+  --foreground: #2d2a32;
+
+  /* Modern Lavender Palette - Darker/Richer */
+  --primary: #7c3aed;
+  /* Violet 600 - More vivid */
+  --primary-foreground: #ffffff;
+
+  --secondary: #ede9fe;
+  /* Violet 100 - Still light for backgrounds but distinct */
+  --secondary-foreground: #5b21b6;
+  /* Violet 800 - High contrast text */
+
+  --muted: #f3f4f6;
+  /* Grayish for muted to avoid too much purple */
+  --muted-foreground: #6d28d9;
+  /* Violet 700 */
+
+  --accent: #c4b5fd;
+  /* Violet 300 - Clearer accent */
+  --accent-foreground: #4c1d95;
+
+  --border: #a78bfa;
+  /* Violet 400 - Much darker/visible border */
+  --input: #a78bfa;
+  --ring: #7c3aed;
+
+  --card: #ffffff;
+  --card-foreground: #2d2a32;
+}
+
+/* Dark Mode - Keeping it standard sleek dark */
+/* Dark Mode - Lavender/Violet Infused */
+.dark {
+  --background: #0d0714; /* Deepest Violet Black */
+  --foreground: #e9d5ff; /* Light Lavender Text */
+  
+  --primary: #a78bfa; /* Violet 400 */
+  --primary-foreground: #0d0714;
+  
+  --secondary: #2e1065; /* Deep Violet (950) */
+  --secondary-foreground: #e9d5ff;
+  
+  --muted: #1e1b4b; /* Deep Indigo/Violet */
+  --muted-foreground: #a78bfa;
+  
+  --accent: #4c1d95; /* Violet 900 */
+  --accent-foreground: #e9d5ff;
+  
+  --border: #5b21b6; /* Violet 800 - Visible but subtle border */
+  --input: #5b21b6;
+  --ring: #8b5cf6;
+  
+  --card: #130c1a; /* Slightly lighter than background */
+  --card-foreground: #e9d5ff;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+
+  --font-sans: var(--font-sans);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), sans-serif;
+}
